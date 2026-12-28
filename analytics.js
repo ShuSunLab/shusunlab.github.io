@@ -30,7 +30,8 @@
   paint();
   if (!ready) return;
   const raw = location.pathname.replace(/\/$/, '').split('/').pop() || 'index';
-  const page = '/' + (raw.endsWith('.html') ? raw : raw + '.html');
+  // Keep the original analytics key so bookmarked links share the same history.
+  const page = /^MiSAIL(?:-dataset)?(?:\.html)?$/.test(raw) ? '/misail.html' : '/' + (raw.endsWith('.html') ? raw : raw + '.html');
   if (!['/index.html','/platforms.html','/datasets.html','/panolamp.html','/misail.html','/publications.html','/tutorials.html','/privacy.html'].includes(page)) return;
   let session;
   function send(kind, resource) {
@@ -55,7 +56,7 @@
     try { localStorage.setItem('ssg-analytics-off', blocked() ? '0' : '1'); paint(); view(); }
     catch { status.textContent = 'This browser does not allow the preference to be saved.'; }
   });
-  const pairs = {dataset_access_click:['panolamp','rt-datasets'], dataset_download_click:['panolamp','rt-datasets'], software_download_click:['holochantwin'], platform_repository_click:['holochantwin'], platform_launch_click:['holochantwin']};
+  const pairs = {dataset_access_click:['panolamp','MiSAIL','rt-datasets'], dataset_download_click:['panolamp','rt-datasets'], software_download_click:['holochantwin'], platform_repository_click:['holochantwin'], platform_launch_click:['holochantwin']};
   document.addEventListener('click', event => {
     const a = event.target.closest?.('a');
     if (!a) return;

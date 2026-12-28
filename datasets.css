@@ -6,7 +6,11 @@
 .dataset-card-copy h2{font-size:30px;margin:14px 0 12px}.dataset-card-copy p{font-size:15px;line-height:1.8;margin-bottom:22px}
 .dataset-card-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:auto}
 .dataset-text-link{font-size:12px;color:var(--accent);text-decoration:underline;text-underline-offset:4px}
-.dataset-coming-soon{background:#edf3f5;color:#315463}
+.misail-download{display:flex;gap:12px 18px;align-items:center;flex-wrap:wrap;margin-top:20px}
+.misail-download .button{font-size:14px;padding:13px 20px}
+.misail-download>span{font-size:13px;color:#536762}
+.page-intro:has(.misail-download)>p:not(.eyebrow){margin-top:16px;font-size:17px;line-height:1.65}
+.misail-copy h2:first-child{margin-top:0}
 .misail-cover{background:#f5f9fa}
 .misail-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;margin-bottom:55px;padding:clamp(24px,3.5vw,52px);border:1px solid var(--border);border-radius:18px;background:#fff}
 .misail-figure{display:block;cursor:zoom-in;width:100%;max-width:510px;justify-self:center}

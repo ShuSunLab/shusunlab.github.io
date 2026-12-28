@@ -15,7 +15,7 @@
     endpoint = new URL('/api/public-stats', collector.origin);
   } catch { unavailable(); return; }
   const raw = location.pathname.replace(/\/$/, '').split('/').pop() || 'index';
-  const page = '/' + (raw.endsWith('.html') ? raw : raw + '.html');
+  const page = /^MiSAIL(?:-dataset)?(?:\.html)?$/.test(raw) ? '/misail.html' : '/' + (raw.endsWith('.html') ? raw : raw + '.html');
   const count = value => Number.isSafeInteger(value) && value >= 0;
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 10000);
@@ -28,10 +28,16 @@
         pageViews: data.pages?.[page],
         datasetClicks: data.totals?.datasetDownloadClicks,
         panolampClicks: data.resources?.panolamp?.downloadClicks,
+        misailClicks: data.resources?.MiSAIL?.downloadClicks,
         softwareClicks: data.resources?.holochantwin?.repositoryClicks
       };
-      if (!counters.every(node => count(values[node.dataset.publicStat]))) throw new Error();
-      counters.forEach(node => { node.textContent = values[node.dataset.publicStat].toLocaleString('en-US'); });
+      for (const node of counters) {
+        const key = node.dataset.publicStat;
+        if (key === 'misailClicks' && !count(values[key])) continue;
+        if (!count(values[key])) throw new Error();
+        node.textContent = values[key].toLocaleString('en-US');
+        if (key === 'misailClicks') node.closest('.usage-stat').hidden = false;
+      }
       status.textContent = '';
       status.hidden = true;
     }).catch(unavailable).finally(() => clearTimeout(timeout));
