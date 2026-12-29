@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fcfcfc"><meta name="description" content="Download MiSAIL for free on ModelScope. Explore simulated maritime wireless channels and sensor observations."><meta name="robots" content="index,follow"><meta property="og:title" content="MiSAIL — ShuSunLab"><meta property="og:description" content="Download MiSAIL for free on ModelScope. Explore simulated maritime wireless channels and sensor observations."><title>MiSAIL — ShuSunLab</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="portal.css"><script src="portal.js" defer></script><script src="site-config.js" defer></script><script src="analytics.js" defer></script><link rel="canonical" href="https://ShuSunLab.github.io/MiSAIL"><meta property="og:url" content="https://ShuSunLab.github.io/MiSAIL"><meta property="og:image" content="https://ShuSunLab.github.io/MiSAIL-maritime.png"><meta property="og:image:width" content="2160"><meta property="og:image:height" content="1600"><meta property="og:image:alt" content="MiSAIL harbor, island, large vessel and offshore wind farm scenes, with RGB, depth, LiDAR and 4D radar views of a ship"><meta property="og:type" content="website"><meta property="og:site_name" content="ShuSunLab"><link rel="stylesheet" href="public-stats.css"><script src="public-stats.js" defer></script><link rel="stylesheet" href="datasets.css"></head><body><a class="skip-link" href="#main">Skip to content</a><header class="header wrap"><div><a class="brand" href="index.html">ShuSunLab</a><p class="brand-subtitle">Scientific Software · Datasets · Research</p></div><button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button><nav id="site-menu" class="site-menu" aria-label="Main navigation"><a href="index.html">Home</a><a href="platforms.html">Simulation Platforms</a><a href="datasets.html" aria-current="page">Multimodal Datasets</a><a href="publications.html">Research & Publications</a><a href="tutorials.html">Tutorials & Videos</a><a href="https://github.com/ShuSunLab" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://icisee.sjtu.edu.cn/jiaoshiml/548.html" target="_blank" rel="noopener noreferrer">Faculty profile <span aria-hidden="true">↗</span></a><a href="https://dash.cloudflare.com/3c6f97cd779b14a8a4eb833f8f05fec4/workers/d1/databases/d4abb3b9-f65b-41f5-adff-e5b896fb768b/console" target="_blank" rel="noopener noreferrer" title="Owner access: Cloudflare sign-in required" aria-label="View statistics (Cloudflare sign-in required)">View statistics <span aria-hidden="true">↗</span></a></nav></header><main id="main" class="wrap"><div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="datasets.html">Multimodal datasets</a><span>/</span><span>MiSAIL</span></div>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fcfcfc"><meta name="description" content="Explore MiSAIL maritime scenarios, synchronized sensor and wireless channel data, recording formats, Python examples and citation. Download recordings on ModelScope."><meta name="robots" content="index,follow"><meta property="og:title" content="MiSAIL — ShuSunLab"><meta property="og:description" content="Explore MiSAIL maritime scenarios, synchronized sensor and wireless channel data, recording formats, Python examples and citation. Download recordings on ModelScope."><title>MiSAIL — ShuSunLab</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="portal.css"><script src="portal.js" defer></script><script src="site-config.js" defer></script><script src="analytics.js" defer></script><link rel="canonical" href="https://ShuSunLab.github.io/MiSAIL"><meta property="og:url" content="https://ShuSunLab.github.io/MiSAIL"><meta property="og:image" content="https://ShuSunLab.github.io/MiSAIL-maritime.png"><meta property="og:image:width" content="2160"><meta property="og:image:height" content="1600"><meta property="og:image:alt" content="MiSAIL harbor, island, large vessel and offshore wind farm scenes, with RGB, depth, LiDAR and 4D radar views of a ship"><meta property="og:type" content="website"><meta property="og:site_name" content="ShuSunLab"><link rel="stylesheet" href="public-stats.css"><script src="public-stats.js" defer></script><link rel="stylesheet" href="datasets.css"><link rel="stylesheet" href="MiSAIL-guide.css"><script src="MiSAIL-guide.js" defer></script></head><body><a class="skip-link" href="#main">Skip to content</a><header class="header wrap"><div><a class="brand" href="index.html">ShuSunLab</a><p class="brand-subtitle">Scientific Software · Datasets · Research</p></div><button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button><nav id="site-menu" class="site-menu" aria-label="Main navigation"><a href="index.html">Home</a><a href="platforms.html">Simulation Platforms</a><a href="datasets.html" aria-current="page">Multimodal Datasets</a><a href="publications.html">Research & Publications</a><a href="tutorials.html">Tutorials & Videos</a><a href="https://github.com/ShuSunLab" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://icisee.sjtu.edu.cn/jiaoshiml/548.html" target="_blank" rel="noopener noreferrer">Faculty profile <span aria-hidden="true">↗</span></a><a href="https://dash.cloudflare.com/3c6f97cd779b14a8a4eb833f8f05fec4/workers/d1/databases/d4abb3b9-f65b-41f5-adff-e5b896fb768b/console" target="_blank" rel="noopener noreferrer" title="Owner access: Cloudflare sign-in required" aria-label="View statistics (Cloudflare sign-in required)">View statistics <span aria-hidden="true">↗</span></a></nav></header><main id="main" class="wrap"><div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="datasets.html">Multimodal datasets</a><span>/</span><span>MiSAIL</span></div>
 <article class="misail-overview" aria-labelledby="misail-title">
   <div class="misail-heading">
     <p class="eyebrow">MULTIMODAL DATASET</p>
     <h1 id="misail-title">MiSAIL</h1>
-    <p>MiSAIL pairs simulated maritime wireless links with sensor observations from Unreal Engine 5 and AirSim.</p>
+    <p>MiSAIL is a <strong>multimodal integrated sea–air–land dataset</strong> for maritime sensing, communication and intelligence. It pairs simulated wireless channels with synchronized RGB, depth, LiDAR and 4D radar observations at both ends of each link.</p>
   </div>
   <figure class="misail-figure">
     <a href="MiSAIL-maritime.png" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size MiSAIL cover in a new tab"><img src="MiSAIL-maritime.webp" width="1620" height="1200" alt="MiSAIL harbor, island, large vessel and offshore wind farm scenes, with RGB, depth, LiDAR and 4D radar views of a ship" decoding="async"></a>
@@ -13,9 +13,206 @@
   <div class="misail-resources">
     <div class="misail-download" id="download"><a class="button primary" href="https://www.modelscope.cn/datasets/MiSAIL/MiSAIL" target="_blank" rel="noopener noreferrer" data-event="dataset_access_click" data-resource="MiSAIL">Free download on ModelScope <span aria-hidden="true">↗</span></a><span>Sign in to ModelScope to download individual recordings.</span></div>
     <div class="misail-figure-links">
+      <a class="dataset-text-link" href="#quickstart">Quick start ↓</a>
+      <a class="dataset-text-link" href="#citation">Cite MiSAIL ↓</a>
       <a class="dataset-text-link" href="MiSAIL-maritime.png" target="_blank" rel="noopener noreferrer">Full-size cover ↗</a>
       <a class="dataset-text-link" href="MiSAIL.png" target="_blank" rel="noopener noreferrer">Routes and communication links ↗</a>
     </div>
     <section class="usage-summary" aria-label="Recorded website activity"><dl class="usage-stats"><div class="usage-stat"><dt>Page views</dt><dd data-public-stat="pageViews">—</dd></div><div class="usage-stat" hidden><dt>MiSAIL download clicks</dt><dd data-public-stat="misailClicks">—</dd></div></dl><p class="usage-caption" data-stats-status aria-live="polite" hidden></p><noscript><p class="usage-caption">Enable JavaScript to view current statistics.</p></noscript></section>
   </div>
-</article></main><footer class="footer wrap"><div><strong>ShuSunLab</strong><p>Wireless research at Shanghai Jiao Tong University</p></div><div class="footer-links"><a href="https://github.com/ShuSunLab" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://icisee.sjtu.edu.cn/jiaoshiml/548.html" target="_blank" rel="noopener noreferrer">Faculty profile <span aria-hidden="true">↗</span></a><a href="https://scholar.google.com/citations?user=_XzTojkAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a><a href="mailto:shusun@sjtu.edu.cn">Contact ↗</a></div><div class="footer-links"><a href="privacy.html">Privacy & analytics</a><a data-analytics-dashboard href="https://dash.cloudflare.com/3c6f97cd779b14a8a4eb833f8f05fec4/workers/d1/databases/d4abb3b9-f65b-41f5-adff-e5b896fb768b/console" target="_blank" rel="noopener noreferrer" title="Owner access: Cloudflare sign-in required" aria-label="View statistics (Cloudflare sign-in required)">View statistics ↗</a></div><div class="footer-note"><span>© 2026 ShuSunLab</span><span>Illustrative covers are labeled</span><span>English / International</span></div></footer></body></html>
+</article>
+<nav class="mi-nav" aria-label="MiSAIL guide">
+  <a href="#overview">Overview</a>
+  <a href="#scenarios">Scenarios</a>
+  <a href="#format">Data format</a>
+  <a href="#quickstart">Quick start</a>
+  <a href="#benchmarks">Benchmarks</a>
+  <a href="#citation">Citation</a>
+</nav>
+<div class="mi-guide">
+  <section id="overview" class="mi-columns" aria-labelledby="overview-title">
+    <div>
+      <h2 id="overview-title">Dataset overview</h2>
+      <p>How does a moving ship’s radio link change as waves tilt its antenna or fog obscures the coastline? MiSAIL lets researchers study the same instant from both ends of a simulated wireless link.</p>
+      <p>Unreal Engine 5 and AirSim capture RGB, depth and LiDAR at the transmitter and receiver. Sionna RT traces radio paths through the same scene. A 4D radar simulation uses the same poses and weather. A shared <code>frame_id</code> ties these observations together within each recording.</p>
+      <dl class="mi-facts">
+        <div><dt>Link types</dt><dd>Sea–sea, sea–air, sea–land, air–land and land–land</dd></div>
+        <div><dt>Radio bands</dt><dd>5.8 and 15 GHz with 400 MHz bandwidth<br>40 and 73 GHz with 4 GHz bandwidth</dd></div>
+        <div><dt>Conditions</dt><dd>Sea states 0, 3 and 6. Clear skies, rain, fog or snow, by day or night. Weather levels range from 1 to 3.</dd></div>
+      </dl>
+    </div>
+    <figure>
+      <a href="MiSAIL-pipeline.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the full data generation diagram in a new tab"><img src="MiSAIL-pipeline.webp" width="1837" height="1148" loading="lazy" alt="The four scenarios feed a common simulation state for cameras, LiDAR, radio propagation and radar. A frame identifier joins their outputs."></a>
+      <figcaption>Figure 1 of the MiSAIL manuscript. The simulation pauses at each sampling instant.</figcaption>
+    </figure>
+  </section>
+
+  <section id="scenarios" aria-labelledby="scenarios-title">
+    <h2 id="scenarios-title">Maritime scenarios</h2>
+    <p>The paper describes four scenarios. The ModelScope release guide lists recordings for the harbor, island and offshore wind farm. Each link folder names the transmitter first.</p>
+    <div class="mi-tabs" aria-label="Select a scenario" role="group" hidden>
+      <button type="button" aria-controls="harbor">Harbor</button>
+      <button type="button" aria-controls="island">Island</button>
+      <button type="button" aria-controls="vessel">Large vessel</button>
+      <button type="button" aria-controls="wind">Offshore wind farm</button>
+    </div>
+    <div class="mi-scene" id="harbor">
+      <div>
+        <h3>Harbor</h3>
+        <p>A shore base station tracks a cargo ship over 500 m past cranes, containers and moored vessels. It also communicates with an unmanned aerial vehicle (UAV) and an unmanned ground vehicle (UGV) on the quay.</p>
+        <p><strong>Study</strong> how changes in visibility affect beam selection as the cargo ship moves.</p>
+        <div class="mi-folder"><span>ModelScope · One ZIP per recording</span><code>Port/BS_Sea_to_Cargo</code></div>
+      </div>
+      <a href="MiSAIL-harbor.webp" target="_blank" rel="noopener noreferrer"><img src="MiSAIL-harbor.webp" alt="Harbor map with a 500 m cargo route, a UAV flight path and base station links" width="1095" height="476" loading="lazy"></a>
+    </div>
+    <div class="mi-scene" id="island">
+      <div>
+        <h3>Island</h3>
+        <p>Ship5 and UAV1 follow the same horizontal route for over 30 km. Shore1 transmits to Ship5 while UAV1 transmits to a nearshore vessel, Ship1.</p>
+        <p><strong>Study</strong> long-range propagation with Earth curvature, sea reflections and atmospheric refraction.</p>
+        <div class="mi-folder"><span>ModelScope · TAR archives and SHA256SUMS</span><code>Island/Shore1_to_Ship5</code><code>Island/UAV1_to_Ship1</code></div>
+      </div>
+      <a href="MiSAIL-island.webp" target="_blank" rel="noopener noreferrer"><img src="MiSAIL-island.webp" alt="Island links from Shore1 to Ship5 and UAV1 to Ship1 along a shared offshore route" width="1095" height="476" loading="lazy"></a>
+    </div>
+    <div class="mi-scene" id="vessel">
+      <div>
+        <h3>Large vessel</h3>
+        <p>A rescue boat passes a large vessel on a 400 m track. As the bearing changes, the hull can block the direct signal. A second boat and a UAV provide other viewpoints.</p>
+        <p><strong>Study</strong> how distant coastal reflections increase delay spread even when the boats are close together.</p>
+        <div class="mi-folder"><span>Data availability</span>The current ModelScope guide lists no download folder for this scenario.</div>
+      </div>
+      <a href="MiSAIL-vessel.webp" target="_blank" rel="noopener noreferrer"><img src="MiSAIL-vessel.webp" alt="A 400 m rescue boat track and links between two boats, a large vessel and a UAV" width="1095" height="476" loading="lazy"></a>
+    </div>
+    <div class="mi-scene" id="wind">
+      <div>
+        <h3>Offshore wind farm</h3>
+        <p>UAV1 communicates with a buoy while hovering and with a service vessel and an offshore substation during turbine inspections. A separate link connects the UAV to shore.</p>
+        <p><strong>Study</strong> how buoy motion affects a link to a hovering UAV in different sea states.</p>
+        <div class="mi-folder"><span>ModelScope · One ZIP per recording</span><code>Offshore_Wind_Farm/Buoy1_to_UAV1</code></div>
+      </div>
+      <a href="MiSAIL-wind.webp" target="_blank" rel="noopener noreferrer"><img src="MiSAIL-wind.webp" alt="Buoy-to-UAV link, turbine inspection path and UAV-to-shore link" width="1095" height="476" loading="lazy"></a>
+    </div>
+    <p class="mi-note">Route maps from Figure 2. Orange arrows show communication links and dashed teal lines trace motion. <a href="MiSAIL.png" target="_blank" rel="noopener noreferrer">View all routes and symbols ↗</a></p>
+  </section>
+
+  <section id="format" aria-labelledby="format-title">
+    <h2 id="format-title">Data format</h2>
+    <p>MiSAIL organizes data by scenario, directed link, recording and frame. Each recording contains a time-ordered sequence of frames. A frame represents one sampling instant, even when it contains multiple views or carriers. Available products and dimensions vary by recording.</p>
+    <table class="mi-table">
+      <caption>Logical dimensions from Table 2 of the manuscript. Sensor shapes refer to one endpoint. Channel shapes refer to one antenna pair and carrier.</caption>
+      <thead><tr><th scope="col">Data product</th><th scope="col">Shape</th><th scope="col">How to read it</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">RGB image</th><td>H × W × 3</td><td>Three color channels on a grid of H rows and W columns.</td></tr>
+        <tr><th scope="row">Depth and mask</th><td>H × W each</td><td>Axial depth in meters on the RGB grid. Use the mask to exclude zero-filled pixels.</td></tr>
+        <tr><th scope="row">LiDAR</th><td>N<sub>p</sub> × 3</td><td>XYZ positions of N<sub>p</sub> returns in meters, in the sensor’s local forward–right–down frame.</td></tr>
+        <tr><th scope="row">4D radar</th><td>N<sub>r</sub> × N<sub>v</sub>, N<sub>r</sub> × N<sub>a</sub>, N<sub>r</sub> × N<sub>e</sub></td><td>Three maps pair range bins with Doppler, azimuth or elevation bins. The simulated radar operates at 77–79 GHz.</td></tr>
+        <tr><th scope="row">Pose</th><td>3 + 4</td><td>Position in meters and an orientation quaternion for each platform, sensor and antenna in a shared world frame with the vertical axis pointing up.</td></tr>
+        <tr><th scope="row">Multipath</th><td>L paths</td><td>Each path has a complex gain, absolute delay, departure and arrival angles, and ordered interactions.</td></tr>
+        <tr><th scope="row">Channel responses</th><td>N<sub>τ</sub> and N<sub>f</sub></td><td>The complex channel impulse response (CIR) is indexed by delay. The channel frequency response (CFR) is indexed by frequency.</td></tr>
+      </tbody>
+    </table>
+    <div class="mi-columns mi-weather">
+      <div>
+        <h3>Weather, waves and calibration</h3>
+        <p>Use <code>weather_state.json</code> to check visibility, precipitation rates, surface wetness and the weather seed. Recordings also describe wind, temperature, pressure and humidity.</p>
+        <p>Wave amplitudes, frequencies, directions and phases, together with <code>wave_time_s</code>, let you reconstruct the sea surface. When duct modeling is enabled, the duct height, surface refractivity, gradient and roughness length define the refractivity profile.</p>
+        <p>To overlay LiDAR on RGB, transform each point using the sensor and camera poses, then project with the camera intrinsics. Apply the recorded refraction mapping where relevant.</p>
+      </div>
+      <figure>
+        <a href="MiSAIL-weather.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the full weather comparison in a new tab"><img src="MiSAIL-weather.webp" alt="Harbor cranes in clear skies, rain, fog and snow. Each row compares day and night RGB, axial depth, top-down LiDAR and projected LiDAR." width="1869" height="995" loading="lazy"></a>
+        <figcaption>Figure 6. The same harbor viewpoint in sea state 0 under clear skies, rain, fog and snow, from top to bottom.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="quickstart" aria-labelledby="start-title">
+    <h2 id="start-title">Quick start</h2>
+    <p>Start with one recording. The complete collection exceeds a terabyte. No additional permission from the authors is required.</p>
+    <div class="mi-start">
+      <ol>
+        <li>
+          <h3>Choose a recording</h3>
+          <p>Sign in to <a href="https://www.modelscope.cn/datasets/MiSAIL/MiSAIL" target="_blank" rel="noopener noreferrer" data-event="dataset_access_click" data-resource="MiSAIL">MiSAIL on ModelScope ↗</a> and open the dataset files tab. Choose the scenario, then the transmitter-to-receiver folder. Download one ZIP for the harbor or wind farm. For the island, choose a recording and download the TAR files you need. Compare their checksums with <code>SHA256SUMS</code>.</p>
+        </li>
+        <li>
+          <h3>Match both endpoints</h3>
+          <p>Extract the files for one recording into their own directory. Join sensor, channel and environmental records by <code>frame_id</code> within that recording. Keep endpoint IDs separate so transmitter and receiver views stay distinct. Check simulation times and sensor timestamps for gaps or duplicates.</p>
+        </li>
+        <li>
+          <h3>Prepare your experiment</h3>
+          <p>For learning tasks, split by recording or trajectory before making time windows. Keep all views and carriers of a frame in the same split. For channel studies, select a carrier and antenna pair before comparing paths or reconstructing the CFR.</p>
+        </li>
+      </ol>
+      <div class="mi-example">
+        <h3>Example recording</h3>
+        <pre><code>Offshore_Wind_Farm/
+  Buoy1_to_UAV1/
+    sea0__rain_l2__night_buoy_uav.zip</code></pre>
+        <p>Buoy1 transmits to UAV1 at night in sea state 0 with level 2 rain.</p>
+        <h3>Inspect the archive with Python</h3>
+        <p>Save the helper alongside the ZIP. Run this command in that directory with Python 3.10 or newer to list the first ten files and count file types without extracting the archive.</p>
+        <pre><code id="mi-command">python MiSAIL-start.py sea0__rain_l2__night_buoy_uav.zip</code></pre>
+        <div class="mi-tools">
+          <a href="MiSAIL-start.py" download class="button primary">Download Python helper</a>
+          <button class="button secondary" type="button" data-copy="mi-command" hidden>Copy command</button>
+        </div>
+        <details>
+          <summary>Reconstruct a frequency response</summary>
+          <p>Equation 2 uses frequency offsets from the carrier because the complex gains already include the carrier phase. Run the two-path synthetic example first.</p>
+          <pre><code>python MiSAIL-start.py --demo &gt; demo.csv</code></pre>
+          <p>For your data, prepare <code>paths.csv</code> with a header of <code>real,imag,delay_s</code> and one row per path for a single frame, link, carrier and antenna pair. These columns are inputs to the helper. Use the real and imaginary parts of each gain and the absolute delay in seconds.</p>
+          <pre><code>python MiSAIL-start.py --paths paths.csv &gt; response.csv</code></pre>
+          <p>The output gives complex responses and magnitudes at 800 offsets spaced 0.5 MHz apart over a 400 MHz band.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="benchmarks" aria-labelledby="benchmarks-title">
+    <h2 id="benchmarks-title">Research benchmarks</h2>
+    <p>Two harbor experiments illustrate how to evaluate decisions using the full simulated channel at each vessel pose. The results below apply to those recordings.</p>
+    <div class="mi-studies">
+      <article>
+        <h3>Beam selection at 40 GHz</h3>
+        <p>Can sensors help predict the strongest of 64 beams five seconds ahead? The study combined eight frames of sensor history with a three-beam radio scan during nighttime snow.</p>
+        <dl><div><dt>Radio only</dt><dd>46.26%</dd></div><div><dt>Radio + RGB + LiDAR</dt><dd>61.22%</dd></div></dl>
+        <p class="mi-note">Top-1 accuracy over 147 forecasts in sea state 3. See Table 5.</p>
+      </article>
+      <article>
+        <h3>Fade detection at 15 GHz</h3>
+        <p>Can one extra frequency probe reveal a missed fade of at least 10 dB? The study started with 40 tones, then probed one more frequency using a learned covariance model or a midpoint rule.</p>
+        <dl><div><dt>40 probes</dt><dd>46 / 60</dd></div><div><dt>41 probes, either rule</dt><dd>51 / 60</dd></div></dl>
+        <p class="mi-note">Detections across 20 offsets per frame in three frames from one voyage. See Figure 13.</p>
+      </article>
+    </div>
+    <p class="mi-note">The paper also compares a 5.8 GHz two-ray model with shore-to-ship measurements. Absolute link margins and long-range fading still require field calibration.</p>
+  </section>
+
+  <section id="citation" aria-labelledby="citation-title">
+    <h2 id="citation-title">Cite MiSAIL</h2>
+    <div class="mi-cite">
+      <div>
+        <h3>MiSAIL: A Multimodal Integrated Sea–Air–Land Dataset for Maritime Sensing, Communication, and Intelligence</h3>
+        <p>Shanyi Lin, Jiarun Zhang, Xiangwen Gu, Jiale Lu, Lihan Zheng and Shu Sun</p>
+        <p class="mi-note">Manuscript · Shanghai Jiao Tong University</p>
+        <p>When using MiSAIL, cite the manuscript and report the ModelScope revision, recording paths and data splits used in your study.</p>
+        <p class="mi-note">Questions about the dataset? <a href="mailto:shusun@sjtu.edu.cn">Contact Shu Sun</a></p>
+      </div>
+      <div>
+        <pre><code id="mi-bib">@unpublished{LinEtAlMiSAIL,
+  title  = {{MiSAIL}: A Multimodal Integrated Sea--Air--Land Dataset for Maritime Sensing, Communication, and Intelligence},
+  author = {Lin, Shanyi and Zhang, Jiarun and Gu, Xiangwen and Lu, Jiale and Zheng, Lihan and Sun, Shu},
+  note   = {Manuscript, Shanghai Jiao Tong University},
+  url    = {https://ShuSunLab.github.io/MiSAIL}
+}</code></pre>
+        <div class="mi-tools">
+          <button type="button" class="button primary" data-copy="mi-bib" hidden>Copy BibTeX</button>
+          <a class="button secondary" href="MiSAIL.bib" download>Download .bib</a>
+          <a href="#main" class="dataset-text-link">Back to top ↑</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main><footer class="footer wrap"><div><strong>ShuSunLab</strong><p>Wireless research at Shanghai Jiao Tong University</p></div><div class="footer-links"><a href="https://github.com/ShuSunLab" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://icisee.sjtu.edu.cn/jiaoshiml/548.html" target="_blank" rel="noopener noreferrer">Faculty profile <span aria-hidden="true">↗</span></a><a href="https://scholar.google.com/citations?user=_XzTojkAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a><a href="mailto:shusun@sjtu.edu.cn">Contact ↗</a></div><div class="footer-links"><a href="privacy.html">Privacy & analytics</a><a data-analytics-dashboard href="https://dash.cloudflare.com/3c6f97cd779b14a8a4eb833f8f05fec4/workers/d1/databases/d4abb3b9-f65b-41f5-adff-e5b896fb768b/console" target="_blank" rel="noopener noreferrer" title="Owner access: Cloudflare sign-in required" aria-label="View statistics (Cloudflare sign-in required)">View statistics ↗</a></div><div class="footer-note"><span>© 2026 ShuSunLab</span><span>Illustrative covers are labeled</span><span>English / International</span></div></footer></body></html>
