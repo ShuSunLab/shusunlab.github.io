@@ -32,6 +32,33 @@
   selectAnchor();
   window.addEventListener('hashchange', selectAnchor);
 
+  // Keep the original anchor usable without JavaScript and on direct #citation visits.
+  const cite = document.querySelector('.mi-cite-action');
+  const dialog = document.getElementById('mi-cite-dialog');
+  if (cite && dialog && typeof dialog.showModal === 'function') {
+    const source = document.querySelector('#citation .mi-cite');
+    const bib = source.lastElementChild.cloneNode(true);
+    bib.querySelector('code').id = 'mi-dialog-bib';
+    bib.querySelector('[data-copy]').dataset.copy = 'mi-dialog-bib';
+    bib.querySelector('.dataset-text-link').remove();
+    dialog.append(source.querySelector('h3').cloneNode(true),
+                  source.querySelector('p').cloneNode(true), bib);
+    cite.setAttribute('aria-haspopup', 'dialog');
+    cite.setAttribute('aria-controls', dialog.id);
+    cite.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      dialog.showModal();
+      dialog.scrollTop = 0;
+    });
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return;
+      const box = dialog.getBoundingClientRect();
+      if (event.clientX < box.left || event.clientX > box.right ||
+          event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+    });
+  }
+
   for (const button of document.querySelectorAll('[data-copy]')) {
     const text = document.getElementById(button.dataset.copy);
     const label = button.textContent;
