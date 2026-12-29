@@ -26,7 +26,6 @@
   <a href="#scenarios">Scenarios</a>
   <a href="#format">Data format</a>
   <a href="#quickstart">Quick start</a>
-  <a href="#benchmarks">Benchmarks</a>
   <a href="#citation">Citation</a>
 </nav>
 <div class="mi-guide">
@@ -168,43 +167,22 @@
     </div>
   </section>
 
-  <section id="benchmarks" aria-labelledby="benchmarks-title">
-    <h2 id="benchmarks-title">Research benchmarks</h2>
-    <p>Two harbor experiments illustrate how to evaluate decisions using the full simulated channel at each vessel pose. The results below apply to those recordings.</p>
-    <div class="mi-studies">
-      <article>
-        <h3>Beam selection at 40 GHz</h3>
-        <p>Can sensors help predict the strongest of 64 beams five seconds ahead? The study combined eight frames of sensor history with a three-beam radio scan during nighttime snow.</p>
-        <dl><div><dt>Radio only</dt><dd>46.26%</dd></div><div><dt>Radio + RGB + LiDAR</dt><dd>61.22%</dd></div></dl>
-        <p class="mi-note">Top-1 accuracy over 147 forecasts in sea state 3. See Table 5.</p>
-      </article>
-      <article>
-        <h3>Fade detection at 15 GHz</h3>
-        <p>Can one extra frequency probe reveal a missed fade of at least 10 dB? The study started with 40 tones, then probed one more frequency using a learned covariance model or a midpoint rule.</p>
-        <dl><div><dt>40 probes</dt><dd>46 / 60</dd></div><div><dt>41 probes, either rule</dt><dd>51 / 60</dd></div></dl>
-        <p class="mi-note">Detections across 20 offsets per frame in three frames from one voyage. See Figure 13.</p>
-      </article>
-    </div>
-    <p class="mi-note">The paper also compares a 5.8 GHz two-ray model with shore-to-ship measurements. Absolute link margins and long-range fading still require field calibration.</p>
-  </section>
-
   <section id="citation" aria-labelledby="citation-title">
     <h2 id="citation-title">Cite MiSAIL</h2>
     <div class="mi-cite">
       <div>
         <h3>MiSAIL: A Multimodal Integrated Sea–Air–Land Dataset for Maritime Sensing, Communication, and Intelligence</h3>
         <p>Shanyi Lin, Jiarun Zhang, Xiangwen Gu, Jiale Lu, Lihan Zheng and Shu Sun</p>
-        <p class="mi-note">Shanghai Jiao Tong University<br>Submitted to arXiv [cs.IT] on <time datetime="2026-12-28">28 December 2026</time></p>
+        <p class="mi-note">Shanghai Jiao Tong University</p>
         <p>When using MiSAIL, cite the manuscript and report the ModelScope revision, recording paths and data splits used in your study.</p>
         <p class="mi-note">Questions about the dataset? <a href="mailto:shusun@sjtu.edu.cn">Contact Shu Sun</a></p>
       </div>
       <div>
-        <pre><code id="mi-bib">@unpublished{LinEtAlMiSAIL,
+        <pre><code id="mi-bib">@misc{LinEtAlMiSAIL,
   title  = {{MiSAIL}: A Multimodal Integrated Sea--Air--Land Dataset for Maritime Sensing, Communication, and Intelligence},
   author = {Lin, Shanyi and Zhang, Jiarun and Gu, Xiangwen and Lu, Jiale and Zheng, Lihan and Sun, Shu},
   year   = {2026},
   month  = dec,
-  note   = {Submitted to {arXiv} [{cs.IT}] on 28 December 2026},
   url    = {https://ShuSunLab.github.io/MiSAIL}
 }</code></pre>
         <div class="mi-tools">

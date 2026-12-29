@@ -60,13 +60,6 @@
 .mi-example summary{font-weight:bold;cursor:pointer;color:var(--accent)}
 .mi-tools{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px}
 .mi-tools .button,.mi-tools a{font-size:14px}
-.mi-studies{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:26px 0 20px}
-.mi-studies article{padding:clamp(18px,2.5vw,35px);border:1px solid #d2dfdf;background:white;border-radius:13px;display:flex;flex-direction:column}
-.mi-studies article>p:first-of-type{margin-bottom:24px}
-.mi-studies article .mi-note{min-height:3.1em}
-.mi-studies dl{margin:auto 0 0;border-top:1px solid #d7e1e1;padding-top:18px;display:grid;grid-template-columns:1fr 1.2fr;gap:14px}
-.mi-studies dt{color:#536770;font-size:14px}
-.mi-studies dd{margin:4px 0 0;font-size:clamp(25px,2.5vw,36px);line-height:1.2;color:var(--accent);font-weight:bold;letter-spacing:-.6px}
 .mi-cite pre{margin:0;background:#edf3f3;color:#1a414a}
 .mi-cite .dataset-text-link{margin-left:auto}
 @media(max-width:940px){
@@ -79,14 +72,12 @@
   .mi-start li{padding-left:40px}
 }
 @media(max-width:700px){
-  .mi-nav{display:grid;grid-template-columns:repeat(3,1fr);gap:0;text-align:center;position:static;padding-block:4px}
+  .mi-nav{flex-wrap:wrap;gap:0 16px;text-align:center;position:static;padding-block:4px}
   .mi-nav a{padding:9px 0;font-size:13px;border-bottom:0}
   .mi-guide section{scroll-margin-top:0}
   .mi-tabs{display:grid;grid-template-columns:1fr 1fr}
   .mi-tabs button{padding:11px 5px;font-size:14px}
   .mi-facts div{grid-template-columns:88px 1fr}
-  .mi-studies{grid-template-columns:1fr}
-  .mi-studies dl>div{display:flex;flex-direction:column;justify-content:space-between}
   .mi-table,.mi-table tbody{display:block}
   .mi-table caption{display:block;caption-side:top;padding:0 0 16px}
   .mi-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -103,5 +94,5 @@
 @media print{
   .mi-nav,.mi-tabs,.mi-tools,.usage-summary{display:none}
   .mi-guide .mi-scene[hidden]{display:grid!important}
-  .mi-guide figure,.mi-guide tr,.mi-scene,.mi-studies article{break-inside:avoid}
+  .mi-guide figure,.mi-guide tr,.mi-scene{break-inside:avoid}
 }
