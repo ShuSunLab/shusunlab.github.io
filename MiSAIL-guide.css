@@ -10,6 +10,19 @@
 .mi-actions .primary{gap:0}
 .mi-actions .mi-platform{white-space:pre}
 .mi-actions .primary [aria-hidden]{margin-left:8px}
+.mi-paper{display:flex;align-items:center;gap:12px;width:100%;max-width:460px;margin-top:16px;padding:13px 16px;border:1px solid #c5dcdc;border-radius:12px;color:var(--accent);background:#eff7f7;line-height:1.35;text-decoration:none}
+.misail-download .mi-paper{margin-top:8px}
+.mi-paper:hover,.mi-paper:focus-visible{border-color:var(--accent);background:#e1f1f0}
+.mi-paper strong{display:block;color:#183f48;font-size:16px}
+.mi-paper small{display:flex;flex-wrap:wrap;gap:2px 12px;color:#465e66;font-size:13px;margin-top:3px}
+.mi-paper svg{flex:none}
+.mi-paper svg:last-child{margin-left:auto}
+@media(max-width:390px){
+  .mi-paper{padding:11px 10px;gap:8px}
+  .mi-paper strong{font-size:15px}
+  .mi-paper small{font-size:12px;column-gap:8px}
+  .mi-paper svg:first-child{width:22px}
+}
 .misail-figure-links{margin-top:0}
 .misail-overview{row-gap:16px}
 .mi-nav a[href="#citation"]{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#183e48}

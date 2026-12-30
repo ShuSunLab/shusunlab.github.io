@@ -42,7 +42,8 @@
     bib.querySelector('[data-copy]').dataset.copy = 'mi-dialog-bib';
     bib.querySelector('.dataset-text-link').remove();
     dialog.append(source.querySelector('h3').cloneNode(true),
-                  source.querySelector('p').cloneNode(true), bib);
+                  source.querySelector('p').cloneNode(true),
+                  source.querySelector('.mi-paper').cloneNode(true), bib);
     cite.setAttribute('aria-haspopup', 'dialog');
     cite.setAttribute('aria-controls', dialog.id);
     cite.addEventListener('click', event => {
